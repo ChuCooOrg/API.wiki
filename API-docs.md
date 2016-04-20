@@ -1,0 +1,156 @@
+## API 結構
+- Base_url：https://richegg.tw/
+
+
+| Route One  | HTTP Verb| Description      |
+| :--------- | :------- | :--------------- |
+| /lists     | `POST`   | 新增清單（cookie） |
+| /tasks     | `GET`    | 取得所有的 Tasks   |
+| /tasks     | `POST`   | 新增一個 Task     |
+| /tasks/:id | `PATCH`  | 更新一個 Task     |
+| /tasks/:id | `DELETE` | 刪除一個 Task     |
+
+## POST /lists
+
+新增清單（cookie）
+
+### Parameters
+```javascript
+{
+  listName: (String)
+}
+```
+
+### Reponsive
+- 201
+```javascript
+{
+  tasks: [
+    {
+      id: (Number),
+      text: (String), 
+      isDone: (Boolean) 
+    }, 
+    { ... }
+  ]
+}
+```
+
+
+## GET /tasks
+
+取得所有的 Tasks
+
+### Parameters
+```javascript
+{
+
+}
+```
+
+### Reponsive
+- 200
+```javascript
+{
+  tasks: [
+    {
+      id: (Number),
+      text: (String), 
+      isDone: (Boolean) 
+    }, 
+    { ... }
+  ]
+}
+```
+
+- 401
+```javascript
+{
+  message: (String)
+}
+```
+
+- 404
+```javascript
+{
+  message: (String)
+}
+```
+
+
+
+## POST /tasks
+
+新增一個 task
+
+### Parameters
+```javascript
+{
+  text: (String)
+}
+```
+
+### Reponsive
+- 201
+```javascript
+{
+  id: (Number),
+  text: (String),
+  isDone: (Boolean)
+}
+```
+
+## PATCH /tasks/:id
+
+更新一個 task
+
+### Parameters
+```javascript
+{
+  isDone: (Boolean)
+}
+```
+
+### Reponsive
+- 200
+```javascript
+{
+  id: (Number),
+  text: (String),
+  isDone: (Boolean)
+}
+```
+
+- 404
+```javascript
+{
+  message: (String)
+}
+```
+
+
+## DELETE /tasks/:id
+
+刪除一個 task
+
+### Parameters
+```javascript
+{
+
+}
+```
+
+### Reponsive
+- 200
+```javascript
+{
+  
+}
+```
+
+- 404
+```javascript
+{
+  message: (String)
+}
+```
