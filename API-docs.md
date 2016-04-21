@@ -1,5 +1,5 @@
 ## API 結構
-- Base_url：https://richegg.tw/
+- Base_url：https://richegg.top/
 
 
 | Route One  | HTTP Verb| Description      |
