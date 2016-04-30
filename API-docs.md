@@ -4,7 +4,7 @@
 
 | Route One  | HTTP Verb| Description      |
 | :--------- | :------- | :--------------- |
-| /lists     | `POST`   | 新增清單（cookie） |
+| /lists     | `POST`   | 驗證清單（cookie） |
 | /tasks     | `GET`    | 取得所有的 Tasks   |
 | /tasks     | `POST`   | 新增一個 Task     |
 | /tasks/:id | `PATCH`  | 更新一個 Task     |
@@ -12,7 +12,7 @@
 
 ## POST /lists
 
-新增清單（cookie）
+驗證清單（cookie）
 
 ### Parameters
 ```javascript
@@ -21,7 +21,7 @@
 }
 ```
 
-### Reponsive
+### Responsive
 - 201
 ```javascript
 {
@@ -48,7 +48,7 @@
 }
 ```
 
-### Reponsive
+### Responsive
 - 200
 ```javascript
 {
@@ -90,7 +90,7 @@
 }
 ```
 
-### Reponsive
+### Responsive
 - 201
 ```javascript
 {
@@ -111,7 +111,7 @@
 }
 ```
 
-### Reponsive
+### Responsive
 - 200
 ```javascript
 {
@@ -140,7 +140,7 @@
 }
 ```
 
-### Reponsive
+### Responsive
 - 200
 ```javascript
 {
